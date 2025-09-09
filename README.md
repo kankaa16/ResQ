@@ -169,9 +169,9 @@ This will open a new tab in your browser with Expo Dev Tools. You can then:
 ---
 
 ### 🤝 New Feature: Theme Toggle
-=======
+
 ### 🚀 New Feature: Theme Toggle
->>>>>>> feature/theme-toggle
+feature/theme-toggle
 
 ResQ now includes a **Dark/Light Theme Toggle** for a better user experience.  
 
@@ -285,6 +285,5 @@ of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
-
-=======
->>>>>>> feature/theme-toggle
+```
+## Made with ❤️ by Kanka Oza
