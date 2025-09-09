@@ -12,7 +12,3 @@ ResQ now includes a **Dark/Light Theme Toggle** for a better user experience.
 2. Tap the **Theme Toggle** switch to change between Dark and Light mode.  
 3. Enjoy the interface in your preferred theme.  
 
-**Benefits:**
-- Improves usability and accessibility.  
-- Offers a modern, comfortable UI experience.  
-- Shows attention to user personalization in app design.
