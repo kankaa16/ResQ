@@ -1,3 +1,4 @@
+
 # ResQ – Women's Safety App
 
 [![GitHub stars](https://img.shields.io/github/stars/kankaa16/ResQ?style=social)](https://github.com/kankaa16/ResQ/stargazers)
@@ -168,6 +169,9 @@ This will open a new tab in your browser with Expo Dev Tools. You can then:
 ---
 
 ### 🤝 New Feature: Theme Toggle
+=======
+### 🚀 New Feature: Theme Toggle
+>>>>>>> feature/theme-toggle
 
 ResQ now includes a **Dark/Light Theme Toggle** for a better user experience.  
 
@@ -180,6 +184,7 @@ ResQ now includes a **Dark/Light Theme Toggle** for a better user experience.
 1. Go to the **Settings** screen.  
 2. Tap the **Theme Toggle** switch to change between Dark and Light mode.  
 3. Enjoy the interface in your preferred theme.  
+
 
 **Benefits:**
 - Improves usability and accessibility.  
@@ -281,3 +286,5 @@ in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 
+=======
+>>>>>>> feature/theme-toggle
